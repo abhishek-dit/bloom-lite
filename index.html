@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Bloom Lite - free link-in-bio template by DigitalItUp
+     https://market.digitalitup.co.in/products/bloom-linkinbio-template
+     Edit everything between the EDIT ME comments. No build step needed. -->
+<title>Riya Kapoor - Links</title>
+<meta name="description" content="Designer and illustrator. Prints, tutorials and my latest work.">
+<meta property="og:title" content="Riya Kapoor - Links">
+<meta property="og:description" content="Designer and illustrator. Prints, tutorials and my latest work.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* EDIT ME: colours */
+    --bg: #f5f4ff;
+    --accent: #4130f5;
+    --accent-2: #ff5c1f;
+    --card: #ffffff;
+    --text: #14121f;
+    --muted: #5d5a70;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    min-height: 100vh;
+    font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(60rem 40rem at 10% -10%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%),
+      radial-gradient(50rem 36rem at 110% 10%, color-mix(in srgb, var(--accent-2) 18%, transparent), transparent 60%),
+      var(--bg);
+    display: flex;
+    justify-content: center;
+    padding: 56px 20px 40px;
+  }
+  main { width: 100%; max-width: 460px; text-align: center; }
+  .avatar {
+    width: 96px; height: 96px; border-radius: 50%;
+    object-fit: cover; display: block; margin: 0 auto 18px;
+    border: 3px solid var(--card);
+    box-shadow: 0 8px 28px rgba(20, 18, 31, .14);
+    background: var(--accent);
+  }
+  h1 {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    font-weight: 700; font-size: 28px; letter-spacing: -.02em; line-height: 1.15;
+  }
+  .bio { margin: 10px auto 0; max-width: 34ch; color: var(--muted); font-size: 16px; line-height: 1.5; }
+  .links { list-style: none; margin-top: 30px; display: grid; gap: 12px; }
+  .links a {
+    display: flex; align-items: center; gap: 14px;
+    padding: 16px 18px; border-radius: var(--radius);
+    background: var(--card); color: var(--text); text-decoration: none;
+    font-weight: 600; font-size: 16px; text-align: left;
+    box-shadow: 0 1px 0 rgba(20, 18, 31, .04), 0 6px 18px rgba(20, 18, 31, .06);
+    border: 1px solid rgba(20, 18, 31, .06);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .links a:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 35%, transparent); box-shadow: 0 10px 26px rgba(20, 18, 31, .10); }
+  .links a:focus-visible, .social a:focus-visible, footer a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .links .emoji { font-size: 20px; width: 28px; text-align: center; flex-shrink: 0; }
+  .links .label { flex: 1; }
+  .links .arrow { color: var(--muted); font-size: 18px; }
+  .social { display: flex; justify-content: center; gap: 10px; margin-top: 28px; }
+  .social a {
+    width: 44px; height: 44px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--card); color: var(--text);
+    border: 1px solid rgba(20, 18, 31, .08);
+    transition: transform .18s ease, color .18s ease;
+  }
+  .social a:hover { transform: translateY(-2px); color: var(--accent); }
+  .social svg { width: 20px; height: 20px; }
+  footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+  footer a { color: var(--muted); }
+  /* gentle entrance */
+  .rise { opacity: 0; transform: translateY(10px); animation: rise .5s ease forwards; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    .rise { animation: none; opacity: 1; transform: none; }
+    .links a, .social a { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <!-- EDIT ME: profile. Replace avatar.png with your own square photo (at least 200x200). -->
+  <img class="avatar rise" src="avatar.png" alt="Riya Kapoor" width="96" height="96">
+  <h1 class="rise" style="animation-delay:.05s">Riya Kapoor</h1>
+  <p class="bio rise" style="animation-delay:.1s">Designer and illustrator in Bengaluru. Prints, tutorials and my latest work, all in one place.</p>
+
+  <!-- EDIT ME: links. Copy a <li> block to add more. -->
+  <ul class="links">
+    <li class="rise" style="animation-delay:.15s"><a href="https://example.com/shop"><span class="emoji" aria-hidden="true">🛍️</span><span class="label">Shop my prints</span><span class="arrow" aria-hidden="true">→</span></a></li>
+    <li class="rise" style="animation-delay:.2s"><a href="https://example.com/portfolio"><span class="emoji" aria-hidden="true">🎨</span><span class="label">Portfolio</span><span class="arrow" aria-hidden="true">→</span></a></li>
+    <li class="rise" style="animation-delay:.25s"><a href="https://example.com/youtube"><span class="emoji" aria-hidden="true">▶️</span><span class="label">Free Procreate tutorials</span><span class="arrow" aria-hidden="true">→</span></a></li>
+    <li class="rise" style="animation-delay:.3s"><a href="https://example.com/newsletter"><span class="emoji" aria-hidden="true">✉️</span><span class="label">Monthly newsletter</span><span class="arrow" aria-hidden="true">→</span></a></li>
+    <li class="rise" style="animation-delay:.35s"><a href="mailto:hello@example.com"><span class="emoji" aria-hidden="true">💬</span><span class="label">Work with me</span><span class="arrow" aria-hidden="true">→</span></a></li>
+  </ul>
+
+  <!-- EDIT ME: social icons. Delete any you do not use. -->
+  <nav class="social rise" style="animation-delay:.4s" aria-label="Social links">
+    <a href="https://instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://youtube.com/" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://x.com/" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.5 4.7H5.7z"/></svg></a>
+    <a href="https://linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13v6.33h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96v5.7h-4z"/></svg></a>
+  </nav>
+
+  <!-- Bloom Lite is free for personal and commercial use as long as this credit stays.
+       Want it removed, plus dark mode, an animated aurora and a spotlight card? Get Bloom. -->
+  <footer class="rise" style="animation-delay:.45s">
+    Made with <a href="https://market.digitalitup.co.in/products/bloom-linkinbio-template">Bloom Lite</a> by DigitalItUp
+  </footer>
+</main>
+</body>
+</html>
